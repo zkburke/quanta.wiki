@@ -1,1 +1,1 @@
-# The Entity Component System for Quanta
+# The Design
