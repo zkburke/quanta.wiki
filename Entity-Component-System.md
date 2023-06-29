@@ -7,3 +7,5 @@ Each archetypes stores a list of "chunks", which are large fixed sized blocks of
 ![image](https://github.com/zkburke/quanta/assets/71035168/8243c1e4-46f0-417b-87e4-5611556c1bdb)
 
 The Archetype design allows for very fast query evaluation and caching, which is will be the most common operation performed on the ECS in most games. It is a trade off between the speed of random access entity operations (addComponent, removeComponent, getComponent ect..) in turn for faster querying and iteration through queries, one which I think is worth it.
+
+# The Entity Mapper
