@@ -13,3 +13,5 @@ The Archetype design allows for very fast query evaluation and caching, which is
 # The Archetype Graph
 
 # The Entity/Component Chunk
+
+# Queries 
