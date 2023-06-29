@@ -9,3 +9,7 @@ Each archetypes stores a list of "chunks", which are large fixed sized blocks of
 The Archetype design allows for very fast query evaluation and caching, which is will be the most common operation performed on the ECS in most games. It is a trade off between the speed of random access entity operations (addComponent, removeComponent, getComponent ect..) in turn for faster querying and iteration through queries, one which I think is worth it.
 
 # The Entity Mapper
+
+# The Archetype Graph
+
+# The Entity/Component Chunk
